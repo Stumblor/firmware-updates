@@ -1,0 +1,120 @@
+s: 1 6-Ball Trough #5
+s: 2 6-Ball Trough #4
+s: 3 6-Ball Trough #3
+s: 4 6-Ball Trough #2
+s: 5 6-Ball Trough #1 (Right)
+s: 6 6-Ball Trough Jam
+s: 7 6-Ball Trough #6 (Left)
+s: 9 Slingshot Left (Lo)
+s: 10 Slingshot Left (Hi)
+s: 11 Outlane Left
+s: 12 Return Lane Left (Lo)
+s: 17 (R)ON Target
+s: 18 R(O)N Target
+s: 19 RO(N) Target
+s: 20 Hermione Target (Lo)
+s: 21 Hermione Target (Hi)
+s: 22 Inner Loop Target
+s: 25 Shooter Lane
+s: 26 Return Lane Right
+s: 28 Inlane Right
+s: 29 Outlane Right
+s: 30 Slingshot Right (Hi)
+s: 31 Slingshot Right (Lo)
+s: 33 Return Lane Left (Hi)
+s: 34 Slingshot Upper (Left)
+s: 35 Slingshot Upper (Right)
+s: 36 Pop Bumper (Right)
+s: 37 Pop Bumper (Left)
+s: 38 Center Lane (Hi)
+s: 39 Diagon Alley Target
+s: 42 Upper Playfield Ramp Enter
+s: 43 Upper Playfield Spinner
+s: 44 Upper Playfield Loop Made
+s: 45 Upper Playfield Target
+s: 73 Scoop
+s: 74 Right Return Lane (Hi)
+s: 75 Return Lane Right Spinner
+s: 76 Right Orbit Enter
+s: 77 Cauldron Made
+s: 78 Under Flipper Made
+s: 81 Side Ramp Made
+s: 82 Inner Loop Enter
+s: 83 Death Eater Lane Enter
+s: 84 Death Eater Lane Made
+s: 85 Inner Loop Made
+s: 86 Return Lane Left Spinner
+s: 87 Left Ramp Enter
+s: 89 VUK
+s: 90 Mid Ramp Made
+s: 91 Right Orbit Magnet
+s: 92 VUK Magnet Made
+s: 93 Staircase Entry
+s: 94 Stairs Right Exit
+s: 97 Mid Ramp Enter
+s: 98 Left Ramp Made
+s: 99 Stairs Left Exit
+s: 100 Stairs Front Exit
+s: 101 Center Lane Enter
+s: 102 Death Eater Drop Target
+s: 105 Wand Lockup #1 (Front)
+s: 106 Wand Lockup #2
+s: 107 Wand Lockup #3 (Back)
+s: 129 Left Flipper EOS
+s: 130 Right Flipper EOS
+s: 131 Upper Right Flipper EOS
+s: 132 Upper Left Flipper EOS
+s: 133 Upper Playfield Left Post
+s: 134 Upper Playfield Right Post
+s: 135 Upper Playfield Back Post
+s: 137 Left Flipper Switch Lower
+s: 138 Left Flipper Switch Upper
+s: 139 Right Flipper Switch Lower
+s: 140 Right Flipper Switch Upper
+s: 141 Enter / Menu Button
+s: 142 Up / Volume+ Button
+s: 143 Down / Volume- Button
+s: 144 Escape / Service Credit Button
+s: 145 1st Coin Switch (Right Chute)
+s: 146 2nd Coin Switch (Left Chute)
+s: 147 3rd Coin Switch (DBV)
+s: 148 4th Coin Switch
+s: 149 5th Coin Switch
+s: 150 Ticket Mech Notch Switch
+s: 153 Start Button
+s: 154 Coin Door Open
+s: 155 Plumb Bob Tilt
+s: 156 Bluetooth
+s: 157 Action Button
+s: 158 Headphone Panel Volume Down
+s: 159 Headphone Panel Volume Up
+s: 160 Headphone Panel Jack Sense
+c: 7 Knocker
+c: 9 Right Flipper Power
+c: 10 Right Flipper Hold
+c: 11 Left Flipper Power
+c: 12 Left Flipper Hold
+c: 13 Trough VUK
+c: 14 Auto Launch
+c: 17 Right Orbit Magnet
+c: 18 VUK Magnet
+c: 19 Upper Sling
+c: 25 Upper Left Flipper Power
+c: 26 Upper Left Flipper Hold
+c: 27 Death Eater Kickback
+c: 28 Inner Loop Diverter
+c: 29 Drop Target Reset
+c: 30 Drop Target Trip
+c: 31 Left Return Up Post
+c: 32 Left Slingshot
+c: 33 Right Slingshot
+c: 34 Left Pop Bumper
+c: 35 VUK
+c: 36 Right Pop Bumper
+c: 37 Upper Right Flipper Power
+c: 38 Upper Right Flipper Hold
+c: 39 Scoop
+c: 40 Outlane Post
+c: 57 Wand Release
+c: 73 Shaker Motor
+c: 79 Start Button Light
