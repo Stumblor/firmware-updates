@@ -1,0 +1,254 @@
+s: 1 Left Outlane
+s: 2 Left Return Lane
+s: 5 Right Return Lane
+s: 6 Right Outlane
+s: 7 Left Slingshot
+s: 8 Right Slingshot
+s: 9 Left Flipper Button
+s: 10 Right Flipper Button
+s: 11 Left Flipper EOS
+s: 12 Right Flipper EOS
+s: 15 Trough 6
+s: 16 Trough 5
+s: 17 Trough 4
+s: 18 Trough 3
+s: 19 Trough 2
+s: 20 Trough 1
+s: 21 Trough Jam
+s: 22 Shooter Lane
+s: 23 Upper Shooter Lane
+s: 30 Right Spinner
+s: 31 Right Ramp Enter
+s: 32 Right Ramp Exit
+s: 33 Left Spinner
+s: 36 Crossbow Home
+s: 37 Crossbow Mark
+s: 39 Encoder 1
+s: 40 Encoder 2
+s: 46 Button Rollover Top
+s: 47 Button Rollover Middle
+s: 48 Button Rollover Bottom
+s: 49 Right Drop
+s: 52 Left Pop Bumper
+s: 53 Right Pop Bumper
+s: 54 Top Pop Bumper
+s: 55 Well Walker
+s: 59 Left Top Lane
+s: 60 Right Top Lane
+s: 61 Tower Target
+s: 62 Right Loop
+s: 63 Left Ramp Exit
+s: 64 Center Lane
+s: 68 Left Loop
+s: 69 Bicycle Girl Hit
+s: 70 Left Ramp Enter
+s: 71 Prison Entrance
+s: 72 Left Prison Target
+s: 73 Right Prison Target
+s: 74 Prison Door Closed
+s: 75 Prison Walker Hit
+s: 78 Left Drop Bottom
+s: 79 Left Drop Middle
+s: 80 Left Drop Top
+s: 90 Action Button
+s: 93 Start Button
+s: 94 Tournament Start Button
+s: 96 Left Coin
+s: 97 Right Coin
+s: 98 Center Coin
+s: 99 Fourth Coin
+s: 100 Fifth Coin
+s: 101 Tilt Pendulum
+s: 102 Sixth Coin
+s: 103 Ticket Notch
+s: 104 Slam Tilt
+s: 105 Ticket Low
+l: 1 Coin Enable
+l: 2 Start Button
+l: 3 Tournament Start
+l: 4 Action Button-R
+l: 5 Action Button-G
+l: 6 Action Button-B
+l: 7 Ticket Low
+l: 11 Left Outlane
+l: 12 Left Return Lane
+l: 13 Shoot Again
+l: 14 Right Return Lane
+l: 15 Right Outlane
+l: 18 1 Walker Killed
+l: 19 2 Walkers Killed
+l: 20 3 Walkers Killed
+l: 21 4 Walkers Killed
+l: 22 5 Walkers Killed
+l: 23 10 Walkers Killed
+l: 24 20 Walkers Killed
+l: 25 30 Walkers Killed
+l: 26 40 Walkers Killed
+l: 27 Last Man Standing
+l: 28 Hammer Multi-Kill
+l: 29 Sword Multi-Kill
+l: 30 Crossbow Multi-Kill
+l: 31 Gun Multi-Kill
+l: 32 Knife Multi-Kill
+l: 33 Axe Multi-Kill
+l: 36 First Aid
+l: 37 Weapons
+l: 38 Food
+l: 39 Blood Bath-R
+l: 40 Blood Bath-G
+l: 41 Blood Bath-B
+l: 44 Well Walker Kill
+l: 45 (W)ELL-R
+l: 46 (W)ELL-G
+l: 47 (W)ELL-B
+l: 48 W(E)LL-R
+l: 49 W(E)LL-G
+l: 50 W(E)LL-B
+l: 51 WE(L)L-R
+l: 52 WE(L)L-G
+l: 53 WE(L)L-B
+l: 54 WEL(L)-R
+l: 55 WEL(L)-G
+l: 56 WEL(L)-B
+l: 57 Well Walker-R
+l: 58 Well Walker-G
+l: 59 Well Walker-B
+l: 62 Right Ramp Walker Kill
+l: 63 Right Ramp Multi-Kill
+l: 64 Arena-R
+l: 65 Arena-G
+l: 66 Arena-B
+l: 67 Right Ramp Arrow-R
+l: 68 Right Ramp Arrow-G
+l: 69 Right Ramp Arrow-B
+l: 72 Extra Ball
+l: 73 Welcome To Woodbury
+l: 76 Left Loop Walker Kill
+l: 77 Left Loop Multi-Kill
+l: 78 Barn-R
+l: 79 Barn-G
+l: 80 Barn-B
+l: 81 Left Loop Arrow-R
+l: 82 Left Loop Arrow-G
+l: 83 Left Loop Arrow-B
+l: 86 Left Ramp Walker Kill
+l: 87 Left Ramp Multi-Kill
+l: 88 CDC-R
+l: 89 CDC-G
+l: 90 CDC-B
+l: 91 Left Ramp Arrow-R
+l: 92 Left Ramp Arrow-G
+l: 93 Left Ramp Arrow-B
+l: 96 Center Lane Walker Kill
+l: 97 Center Lane Multi-Kill
+l: 98 Riot-R
+l: 99 Riot-G
+l: 100 Riot-B
+l: 101 Center Lane Arrow-R
+l: 102 Center Lane Arrow-G
+l: 103 Center Lane Arrow-B
+l: 106 Left Prison Target
+l: 107 Right Prison Target
+l: 109 (P)RISON-R
+l: 110 (P)RISON-G
+l: 111 (P)RISON-B
+l: 112 P(R)ISON-R
+l: 113 P(R)ISON-G
+l: 114 P(R)ISON-B
+l: 115 PR(I)SON-R
+l: 116 PR(I)SON-G
+l: 117 PR(I)SON-B
+l: 118 PRI(S)ON-R
+l: 119 PRI(S)ON-G
+l: 120 PRI(S)ON-B
+l: 121 PRIS(O)N-R
+l: 122 PRIS(O)N-G
+l: 123 PRIS(O)N-B
+l: 124 PRISO(N)-R
+l: 125 PRISO(N)-G
+l: 126 PRISO(N)-B
+l: 129 Right Loop Walker Kill
+l: 130 Right Loop Multi-Kill
+l: 131 Tunnel-R
+l: 132 Tunnel-G
+l: 133 Tunnel-B
+l: 134 Right Loop Arrow-R
+l: 135 Right Loop Arrow-G
+l: 136 Right Loop Arrow-B
+l: 139 Left Pop Bumper-R
+l: 140 Left Pop Bumper-G
+l: 141 Left Pop Bumper-B
+l: 142 Right Pop Bumper-R
+l: 143 Right Pop Bumper-G
+l: 144 Right Pop Bumper-B
+l: 145 Top Pop Bumper-R
+l: 146 Top Pop Bumper-G
+l: 147 Top Pop Bumper-B
+l: 150 Button Rollover Top-R
+l: 151 Button Rollover Top-G
+l: 152 Button Rollover Top-B
+l: 153 Button Rollover Middle-R
+l: 154 Button Rollover Middle-G
+l: 155 Button Rollover Middle-B
+l: 156 Button Rollover Bottom-R
+l: 157 Button Rollover Bottom-G
+l: 158 Button Rollover Bottom-B
+l: 160 Tower
+l: 161 Left Top Lane
+l: 162 Right Top Lane
+l: 170 Billboard Bicycle Girl
+l: 171 Billboard Crossbow
+l: 172 Billboard Fish Tank
+l: 173 Fish Tank Head 1
+l: 174 Fish Tank Head 2
+l: 175 Fish Tank Head 3
+l: 177 Demux Lamp A
+l: 178 Demux Lamp B
+l: 180 Coin Door GI
+l: 181 Bottom GI-WHT
+l: 182 Bottom GI-RED
+l: 183 Bottom Arch
+l: 185 Top GI-WHT
+l: 186 Top GI-RED
+l: 187 Backpanel GI
+l: 190 Horde Flash
+l: 191 2X Playfield Flash
+l: 192 Siege Flash
+l: 193 Well Walker Flash
+l: 195 Pop Flash
+l: 196 Left Dome Flash
+l: 197 Right Dome Flash
+l: 198 Right Spinner Flash
+l: 199 Left Loop Flash
+l: 200 Bicycle Girl Flash-WHT
+l: 201 Bicycle Girl Flash-RED
+l: 202 Center Lane Flash
+l: 203 Prison Bottom Flash-X2
+l: 204 Prison Top Flash
+l: 205 Left Sling Head Flash
+l: 206 Right Sling Head Flash
+c: 1 Trough
+c: 2 Auto Plunger
+c: 3 Left Flipper
+c: 4 Right Flipper
+c: 5 Left Slingshot
+c: 6 Right Slingshot
+c: 7 Shaker Motor
+c: 8 Diverter Magnet
+c: 9 Crossbow Motor
+c: 10 Crossbow Eject
+c: 11 Left Pop Bumper
+c: 12 Right Pop Bumper
+c: 13 Bicycle Girl Ramp
+c: 14 Well Walker Magnet
+c: 15 Prison Doors
+c: 16 Prison Magnet
+c: 17 Demux Source
+c: 18 Well Walker
+c: 19 Top Pop Bumper
+c: 21 Right Drop Reset
+c: 22 Right Drop Trip
+c: 23 Left Drop Reset
+c: 33 Coin Meter
+c: 34 Ticket Meter
+c: 35 Ticket Dispenser

@@ -1,0 +1,136 @@
+s: 12 Drac Standup Top
+s: 15 Drac Standup Bottom
+s: 16 Left Outlane
+s: 17 Right Return Lane
+s: 18 Shooter Lane
+s: 23 Tomb Treasure
+s: 25 Dracula Target
+s: 26 Left Return Lane
+s: 27 Right Outlane
+s: 28 Left Eject
+s: 31 Trough Eject
+s: 32 Trough 1
+s: 33 Trough 2
+s: 34 Trough 3
+s: 35 Trough 4
+s: 36 Right Popper
+s: 42 L Flipper Opto
+s: 43 R Flipper Opto
+s: 44 Left Blue Target
+s: 45 Center Blue Target
+s: 46 Right Blue Target
+s: 47 LF Flipper Prox
+s: 48 RT Flipper Prox
+s: 51 Left Sling
+s: 52 Right Sling
+s: 53 Left Jet
+s: 54 Right Jet
+s: 55 Bottom Jet
+s: 61 Left Loop Low
+s: 62 Left Loop High
+s: 63 Right Loop Low
+s: 64 Right Loop High
+s: 65 Center Loop
+s: 66 Left Ramp Enter
+s: 67 Left Ramp Exit
+s: 68 Center Ramp Enter
+s: 71 Right Ramp Enter
+s: 72 Right Ramp Exit
+s: 73 Right Ramp Lock
+s: 74 Dracula Pos 5
+s: 75 Dracula Pos 4
+s: 76 Dracula Pos 3
+s: 77 Dracula Pos 2
+s: 78 Dracula Pos 1 home
+s: 81 Bank Up
+s: 82 Bank Down
+s: 83 Frank Table Down
+s: 84 Frank Table Up
+s: 85 L Bank Target
+s: 86 R Bank Target
+s: 87 Frank Hit
+l: 11 Monster Mosh Pit
+l: 12 Half Moon
+l: 13 Frank Arrow
+l: 14 Drac-Attack
+l: 15 Extra Ball
+l: 16 Monsters of Rock
+l: 17 Monster Bash
+l: 18 Mummy Mayhem
+l: 21 Right Ramp Arrow
+l: 22 Rock C.D.
+l: 23 Right Return
+l: 24 Full Moon Fever
+l: 25 Right Gargle
+l: 26 Right Warm Up
+l: 27 Right Ramp
+l: 28 Right Loop Arrow
+l: 31 Quarter Moon
+l: 32 Left Blue Target
+l: 33 Tomb Treasure
+l: 34 Drac Standup Top
+l: 35 Right Top Lane
+l: 36 Center Top Lane
+l: 37 Left Top Lane
+l: 38 Drac Standup Bottom
+l: 41 Left Return
+l: 42 Left Outlane
+l: 43 3/4 Moon
+l: 44 Right Blue Target
+l: 45 Left Ramp Arrow
+l: 46 Left Primp
+l: 47 Left Warm Up
+l: 48 Left Gargoyle
+l: 51 Guitar
+l: 52 Drums
+l: 53 Bass Guitar
+l: 54 Keyboard
+l: 55 Microphone
+l: 56 Saxophone
+l: 57 Ctr Loop Arrow 3
+l: 58 Center Blue Target
+l: 61 Creature
+l: 62 Bride
+l: 63 Frankenstein
+l: 64 Mummy
+l: 65 Wolfman
+l: 66 Dracula
+l: 67 Right Outlane
+l: 68 Shoot Again
+l: 71 L Frank Arm
+l: 72 L Frank Leg
+l: 73 Frank Torso
+l: 74 Frank Head
+l: 75 R Frank Leg
+l: 76 R Frank Arm
+l: 77 Left Loop Arrow
+l: 81 Muck
+l: 82 Seaweed
+l: 83 Algae
+l: 84 Pond Scum
+l: 85 Ctr Loop Arrow 2
+l: 86 Ctr Loop Arrow 1
+c: 1 Auto Plunger
+c: 2 Bride Post
+c: 3 Mummy Coffin
+c: 5 Left Gate
+c: 6 Right Gate
+c: 8 Ramp Lock Post
+c: 9 Trough Eject
+c: 10 Left Sling
+c: 11 Right Sling
+c: 12 Left Jet
+c: 13 Right Jet
+c: 14 Bottom Jet
+c: 15 Left Eject
+c: 16 Right Popper
+c: 17 Wolfman Flasher
+c: 18 Bride Flasher
+c: 19 Frankenstein Flasher
+c: 20 Drac Coffin Flasher
+c: 21 Creature Flasher
+c: 22 Jets/Mummy Flasher
+c: 23 Right Popper Flasher
+c: 24 Frank Arrow Flasher
+c: 25 Monsters of Rock Flasher
+c: 26 Wolfman Loop Flasher
